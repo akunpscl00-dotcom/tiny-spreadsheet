@@ -125,7 +125,7 @@ while(is('%')){p++
 let b=a
 a=()=>(z=N(b()),er(z)?z:z/100)}return a},
 Cm=bn(bn(bn(bn(bn(Pc,['^']),['*','/']),['+','-']),['&']),CM),
-fm=v=>er(v)?v.e:ty(v)=='boolean'?v?'TRUE':'FALSE':ty(v)=='string'?JSON.stringify(v):''+(v||0)
+fm=v=>er(v)?v.e:ty(v)=='boolean'?T(v):ty(v)=='string'?JSON.stringify(v):''+(v||0)
 for(let id of fs.readdirSync(I).sort()){let Fm=[],o='',x,y,s,st,g
 S={}
 for(let l of fs.readFileSync(I+'/'+id+'/workbook.txt','utf8').split('\n')){if(!l)continue
